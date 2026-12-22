@@ -27,7 +27,7 @@ clap = { version = "4", features = ["derive"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 tracing-appender = "0.2"
-rusqlite = { version = "0.41", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 sha2 = "0.11"
 hex = "0.4"
 regex = "1"
@@ -36,7 +36,7 @@ rayon = "1"
 indicatif = "0.18"
 ndarray = { version = "0.17", optional = true }
 ort = { version = "=2.0.0-rc.15", default-features = false, features = ["ndarray", "std"], optional = true }
-tokenizers = { version = "0.23", default-features = false, features = ["onig"], optional = true }
+tokenizers = { version = "1.0", default-features = false, features = ["onig"], optional = true }
 
 # Always available for update checking
 ureq = { version = "3", default-features = false, features = ["rustls", "json"] }
@@ -95,7 +95,7 @@ insta = "1.47"
 regex = "1"
 proptest = "1"
 criterion = { version = "0.8", features = ["html_reports"] }
-rusqlite = { version = "0.41", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 
 [[bench]]
 name = "indexing"
